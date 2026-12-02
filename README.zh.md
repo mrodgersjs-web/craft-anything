@@ -3,8 +3,8 @@
 <p align="center">
   <a href="https://getartcraft.com/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="docs/brand/artcraft-logo-white.svg">
-      <img alt="ArtCraft" src="docs/brand/artcraft-logo.svg" width="200">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/app-icon/ai.storyteller.craft-anything.png">
+      <img alt="ArtCraft" src="assets/app-icon/ai.storyteller.craft-anything.png" width="200">
     </picture>
   </a>
 </p>
@@ -346,7 +346,7 @@ Copyright (c) 2026 ArtCraft Team and the Craft Anything contributors ([CONTRIBUT
 [`docs/brand/LICENSE-brand.txt`](docs/brand/LICENSE-brand.txt)。分支和修改版必须移除它们。
 
 <p align="center">
-  <a href="https://getartcraft.com/"><img alt="ArtCraft" src="docs/brand/artcraft-mark.svg" width="28"></a><br>
+  <a href="https://getartcraft.com/"><img alt="ArtCraft" src="assets/app-icon/ai.storyteller.craft-anything.png" width="28"></a><br>
   <sub>由 <a href="https://getartcraft.com/">ArtCraft</a> 团队与社区制作。</sub>
 </p>
 

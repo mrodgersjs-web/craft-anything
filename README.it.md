@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://getartcraft.com/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="docs/brand/artcraft-logo-white.svg">
-      <img alt="ArtCraft" src="docs/brand/artcraft-logo.svg" width="200">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/app-icon/ai.storyteller.craft-anything.png">
+      <img alt="ArtCraft" src="assets/app-icon/ai.storyteller.craft-anything.png" width="200">
     </picture>
   </a>
 </p>
@@ -432,6 +432,6 @@ e di Craft Anything, secondo [`docs/brand/LICENSE-brand.txt`](docs/brand/LICENSE
 I fork e le versioni modificate devono rimuoverli.
 
 <p align="center">
-  <a href="https://getartcraft.com/"><img alt="ArtCraft" src="docs/brand/artcraft-mark.svg" width="28"></a><br>
+  <a href="https://getartcraft.com/"><img alt="ArtCraft" src="assets/app-icon/ai.storyteller.craft-anything.png" width="28"></a><br>
   <sub>Creato dal team e dalla community <a href="https://getartcraft.com/">ArtCraft</a>.</sub>
 </p>
